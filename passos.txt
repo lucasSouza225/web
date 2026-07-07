@@ -1,0 +1,9 @@
+Para inciar a api:
+
+    venv\Scripts\activate
+    uvicorn main:app --reload
+        para testar: 
+            http://localhost:8000
+
+@DESKTOP-MUP5DCO
+246813
